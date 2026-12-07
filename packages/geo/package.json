@@ -15,10 +15,10 @@
   },
   "dependencies": {
     "@terracolombia/shared": "workspace:*",
-    "@turf/area": "^7.2.0",
-    "@turf/bbox": "^7.2.0",
-    "@turf/boolean-valid": "^7.2.0",
-    "@turf/circle": "^7.2.0",
+    "@turf/area": "^7.5.1",
+    "@turf/bbox": "^7.5.1",
+    "@turf/boolean-valid": "^7.5.1",
+    "@turf/circle": "^7.5.1",
     "h3-js": "^4.1.0",
     "zod": "^3.24.1"
   },
